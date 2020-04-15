@@ -13,9 +13,9 @@
 **Run commands inside the container**
 * `docker exec -it <friendly-name> ls`
 
-**Stop a container**
+**Stop a running container by id**
 1. `docker ps -a`
-2. `docker stop web-server`
+2. `docker stop <id>`
 
 **Remove image by id**
 1. `docker images`
