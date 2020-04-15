@@ -11,7 +11,8 @@
 1.  `docker images`
 
 **Run commands inside the container**
-1. `docker exec -it <friendly-name> ls`
+1. `docker container ls -a`
+2. `docker exec -it <friendly-name> <bash command>`
 
 **Stop a running container by id**
 1. `docker ps -a`
