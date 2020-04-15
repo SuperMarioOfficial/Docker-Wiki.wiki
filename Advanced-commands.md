@@ -24,7 +24,3 @@
 
 **This command allows us to exec another process in a running container. **
 1. `docker exec option container_id/container_name`
-
-**Run commands inside the container**
-* `docker exec web-server ls /etc/nginx`
-* `docker run -it <container-name> /bin/bash`
