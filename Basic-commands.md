@@ -10,7 +10,7 @@
 **List all containers**
 1.  `docker images`
 
-**Run commands inside the container**
+**Run commands inside the container by name**
 1. `docker container ls -a`
 2. `docker exec -it <friendly-name> <bash command>`
 
