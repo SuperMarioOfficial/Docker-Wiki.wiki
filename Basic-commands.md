@@ -20,7 +20,7 @@
 
 **Remove image by id**
 1. `docker images`
-2.` docker rm <id>`
+2. ` docker rm <id>`
 
 **Remove all unused containers (Warning: it keeps only the active ones)**
 1. `docker system prune -a`
