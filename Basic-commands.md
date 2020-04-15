@@ -21,5 +21,5 @@
 1. `docker images`
 2.` docker rm <id>`
 
-**Remove all containers**
-1. `docker container prune`
+**Remove all unused containers (Warning: it keeps only the active ones)**
+1. `docker system prune -a`
