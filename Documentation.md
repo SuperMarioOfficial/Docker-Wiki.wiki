@@ -1,4 +1,3 @@
-## Documentation
 ### Installing
 ```
 sudo apt update
