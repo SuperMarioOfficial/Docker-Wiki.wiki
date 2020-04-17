@@ -79,12 +79,6 @@ ENTRYPOINT  <command><par1><par2><parN>
   - volume 
   - tmpfs temporary file system, live for the life of the container
 
-### How to dockerize a git repository [source](https://developer.okta.com/blog/2018/09/27/test-your-github-repositories-with-docker-in-five-minutes)
-```
-docker run -p 3000:3000 -e github='https://github.com/pmcdowell-okta/dockertest.git' -it oktaadmin/dockertest
-```
- 
-
 
 ## References
 #### Youtube videos
