@@ -1,5 +1,3 @@
-Docker Wiki!
-
 ## Documentation
 ### Installing
 ```
