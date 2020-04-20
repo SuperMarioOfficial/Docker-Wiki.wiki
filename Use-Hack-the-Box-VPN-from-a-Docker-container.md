@@ -13,8 +13,13 @@ ENV TERM xterm-256color
 # do APT update
 RUN apt-get -y update && apt-get -y dist-upgrade && apt-get -y autoremove && apt-get clean
 # install system essentials
-RUN apt-get install build-essential curl file git openvpn bridge-utils kali-linux-nethunter net-tools seclists zsh -y
+apt-get install -y build-essential jq strace ltrace curl wget gcc dnsutils netcat gcc-multilib net-tools vim gdb gdb-multiarch python python3 python3-pip python3-dev libssl-dev libffi-dev wget git make procps 
+RUN apt-get install file git openvpn bridge-utils net-tools seclists zsh -y
+RUN apt-get install kali-tools-web  kali-tools-database  kali-tools-passwords  kali-tools-exploitation -y
 RUN apt-get install sudo -y
+pip3 install pwntools
+pip install pwntools
+RUN $ sh -c "$(curl -fsSL https://raw.githubusercontent.com/SuperMarioOfficial/DevOps-Playground/master/scripts/install_osquery.sh)"
 
 # create a new user
 RUN adduser --quiet --disabled-password --shell /bin/bash --home /home/newuser --gecos "User" newuser
@@ -26,7 +31,8 @@ USER newuser
 WORKDIR /home/newuser
 
 #Copy necessary files for VPN and tunneling
-COPY *.ovpn enable-tunnel.sh ./
+COPY *.ovpn ./
+RUN $ sh -c "$(curl -fsSL https://raw.githubusercontent.com/SuperMarioOfficial/Docker-Wiki/master/docker_networking.sh)"
 ```
 
 ```
