@@ -14,6 +14,9 @@ ENV TERM xterm-256color
 RUN apt-get -y update && apt-get -y dist-upgrade && apt-get -y autoremove && apt-get clean
 # install system essentials
 apt-get install -y build-essential jq strace ltrace curl wget gcc dnsutils netcat gcc-multilib net-tools vim gdb gdb-multiarch python python3 python3-pip python3-dev libssl-dev libffi-dev wget git make procps 
+apt-get install iodine -y
+
+
 RUN apt-get install file git openvpn bridge-utils net-tools seclists zsh -y
 RUN apt-get install kali-tools-web  kali-tools-database  kali-tools-passwords  kali-tools-exploitation -y
 RUN apt-get install sudo -y
