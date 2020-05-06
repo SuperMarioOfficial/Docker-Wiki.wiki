@@ -7,3 +7,12 @@ To build a Docker image, you need to create a Dockerfile. It is a plain text fil
     VOLUME — create mount-point for a volume
     CMD — set executable for container
 ```
+
+### Build the container
+```
+docker build -t <name>:<version> .
+```
+### Run
+```
+docker run --rm -v $PWD:/pwd -d --name <name> -i  <name>:<version>
+```
