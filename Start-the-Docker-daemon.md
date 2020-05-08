@@ -1,10 +1,6 @@
+```
+sudo systemctl start docker
 
+sudo service docker start
 
-`    systemctl:`
-
-    `$ sudo systemctl start docker`
-
-    `service:`
-
-    `$ sudo service docker start`
-
+```
